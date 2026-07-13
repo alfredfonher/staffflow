@@ -1,0 +1,19 @@
+{
+  "name": "staffflow-demo",
+  "private": true,
+  "packageManager": "pnpm@10.14.0",
+  "scripts": {
+    "bootstrap": "pnpm install && pnpm build",
+    "dev": "bash ./scripts/dev.sh",
+    "startup:clean": "bash ./scripts/startup-clean.sh",
+    "startup:resume": "pnpm dev",
+    "build": "pnpm --dir apps/api build && pnpm --dir apps/web build",
+    "start": "bash ./scripts/start-all.sh",
+    "test": "pnpm --dir apps/api test && pnpm --dir apps/web test",
+    "test:e2e": "pnpm --dir apps/api test:e2e && pnpm --dir apps/web test:e2e",
+    "db:setup": "pnpm --dir apps/api prisma:generate && pnpm --dir apps/api prisma:push",
+    "seed": "pnpm --dir apps/api prisma:seed",
+    "seed:catalogs": "pnpm --dir apps/api seed:catalogs",
+    "status": "bash ./scripts/db-manager.sh status"
+  }
+}
