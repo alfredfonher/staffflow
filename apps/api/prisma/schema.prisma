@@ -417,7 +417,7 @@ model ActaExtranjeria {
   fechaActa         DateTime  @map("fecha_acta")
   funcion           String
   paisDestinoId     String    @map("pais_destino_id")
-  organismo         String    @default("ICE")
+  organismo         String    @default("STAFFFLOW")
   clave             String?
   esSalida          Boolean   @default(true)
   observaciones     String?

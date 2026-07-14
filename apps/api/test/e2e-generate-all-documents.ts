@@ -155,7 +155,7 @@ async function generateSolicitudPasaporte(): Promise<Buffer> {
   drawLabel(page, 'Cuño', margin + 474, y - 15, 8);
 
   // Footer
-  drawText(page, 'Este documento debe acompañarse del formulario X-22 A ICE.', {
+  drawText(page, 'Este documento debe acompañarse del formulario X-22 A.', {
     x: margin,
     y: 34,
     size: 8,
@@ -281,7 +281,7 @@ async function generateActaExtranjeria(): Promise<Buffer> {
   drawField(page, 'Provincia', 'La Habana', margin + 205, y, contentWidth - 205);
   y -= 36;
   drawField(page, 'Municipio', 'Plaza', margin, y, 200);
-  drawField(page, 'Centro de trabajo', 'ICE', margin + 205, y, contentWidth - 205);
+  drawField(page, 'Centro de trabajo', 'StaffFlow', margin + 205, y, contentWidth - 205);
   y -= 50;
 
   drawText(page, 'TIPO DE PASAPORTE', { x: margin, y, size: 12, bold: true });

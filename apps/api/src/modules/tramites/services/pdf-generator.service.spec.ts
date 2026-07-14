@@ -10,7 +10,7 @@ describe('PdfGeneratorService', () => {
   const launchMock = puppeteer.launch as jest.Mock;
 
   const createActaData = () => ({
-    organismo: 'ICE',
+    organismo: 'STAFFFLOW',
     clave: 'X-22',
     numeroActa: '15',
     esSalida: true,

@@ -39,7 +39,7 @@ describe('PdfService', () => {
     mockPrismaService.actaExtranjeria.findUnique.mockResolvedValue({
       id: 'acta-1',
       fechaActa: new Date('2026-06-01'),
-      organismo: 'ICE',
+      organismo: 'STAFFFLOW',
       clave: 'X-22',
       numeroActa: '15',
       ano: 2026,

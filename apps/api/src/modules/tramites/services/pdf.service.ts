@@ -1323,7 +1323,7 @@ extranjería que sean necesarios.`;
     drawText(year, left + 344, y + 3, 8);
 
     y -= 80;
-    drawCentered('EL ICE', left + 55, y + 19, 120, 8, true);
+    drawCentered('LA EMPRESA', left + 55, y + 19, 120, 8, true);
     drawCentered('EL COOPERANTE', right - 175, y + 19, 140, 8, true);
     drawBlankLine(left + 55, y, 135);
     drawBlankLine(right - 175, y, 140);
@@ -1343,7 +1343,7 @@ extranjería que sean necesarios.`;
   }
 
   // ============================================
-  // FORMULARIO X-22 A ICE - SOLICITUD DE PASAPORTE
+  // FORMULARIO X-22 A - SOLICITUD DE PASAPORTE
   // Formato exacto según docs/1.png y docs/2.png
   // ============================================
   async generarFormularioSolicitudPasaporteX22(pasaporteId: string): Promise<Buffer> {
@@ -1510,7 +1510,7 @@ extranjería que sean necesarios.`;
     const organoW = CONTENT_WIDTH * 0.5;
     drawBox(MARGIN, currentY - 28, organoW, 28);
     drawTextLeft('Órgano Solicitante', MARGIN + 5, currentY - 10, 6, true);
-    drawTextCentered('ICE', MARGIN, currentY - 22, organoW, 7, true);
+    drawTextCentered('STAFFFLOW', MARGIN, currentY - 22, organoW, 7, true);
     drawBox(MARGIN + organoW, currentY - 28, CONTENT_WIDTH - organoW, 28);
     drawTextCentered('MOTIVO DEL VIAJE', MARGIN + organoW, currentY - 10, CONTENT_WIDTH - organoW, 6, true);
     drawTextCentered('CONVENIO DE COLABORACIÓN', MARGIN + organoW, currentY - 22, CONTENT_WIDTH - organoW, 7, true);
@@ -1845,7 +1845,7 @@ extranjería que sean necesarios.`;
 
     const profesor = pasaporte.profesor;
     const data = this.buildActaExtranjeriaTemplateData({
-      organismo: 'ICE',
+      organismo: 'STAFFFLOW',
       clave: '',
       numeroActa: pasaporte.numeroArchivo || pasaporte.numero || 'S/N',
       esSalida: true,
